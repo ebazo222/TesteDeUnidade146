@@ -1,0 +1,18 @@
+TDD
+Test Driven Development
+Desenvolvimento Direcionado por Testes
+
+Abordagem de Teste Primeiro <-- Shift Left <<--Regra 10 de Myers
+
+Viável? Sim
+Inverte o processo tradicional.
+
+O Dev passa a trabalhar nesta sequencia:
+1 - Entende as histórias dos usuários
+2 - Cria o esqueleto / snippet de cada função ou método
+   (nome da função, parametros de entrada e retorno) 
+3 - cria pelo menos um teste de unidade para cada função
+4 - todos os dias executamos todos os testes de unidade
+
+Ganho é obter um monitoramento diário do progresso real da construção do software: 
+"Software funcionando é uma medida de progresso"
